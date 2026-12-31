@@ -7,9 +7,17 @@
 
 I'm a software engineer and photographer in Liverpool. I build tools for creators, because I am one.
 
-Every picture above is the same name typed into a different template. They're all below, free to use. Change one file and the name is yours.
+Every picture above is the same name typed into a different template. The templates are all below, free to use. Change one file and the name is yours.
 
 **[danielobeng.dev](https://danielobeng.dev)**
+
+## Me Man Ghana
+
+<a href="https://www.memanghana.com"><img src="images/memanghana.jpg" width="100%" alt="The Me Man Ghana homepage, with the words Learn Ghana. Add to its story."></a>
+
+A place to learn Ghana's history, languages, folktales, festivals and symbols, and add what you know. I built it, and it's live.
+
+**[memanghana.com](https://www.memanghana.com)**
 
 ## Thirteen portfolios you can walk into
 
