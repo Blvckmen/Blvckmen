@@ -5,23 +5,33 @@
   </picture>
 </a>
 
-I'm a software engineer and photographer in Liverpool. I build tools for creators, because I am one.
+I'm a full-stack software engineer in Liverpool, and a photographer. I build tools for creators, because I am one. I work mainly in TypeScript, React and Node.js, and I use AI coding tools.
 
-Every picture above is the same name typed into a different template. The templates are all below, free to use. Change one file and the name is yours.
+I'm open to software engineering roles.
 
-**[danielobeng.dev](https://danielobeng.dev)**
+**[Portfolio](https://danielobeng.dev)** · **[CV](https://danielobeng.dev/assets/Daniel-Obeng-CV.pdf)** · **[Email](mailto:danielobengs790@gmail.com)**
+
+## Clipment
+
+Records live streams, finds the best moments and posts them as short clips. It published over 4,000 posts between November and mid-December 2026. The code is private, but I've written up the decisions behind it and what broke along the way.
+
+TypeScript, React, Next.js, Cloudflare Workers, D1, R2, FFmpeg
+
+**[How I built it](https://danielobeng.dev/#how-clipment)** · **[Open Clipment](https://clipflow.danielobeng42.workers.dev/)**
 
 ## Me Man Ghana
 
 <a href="https://www.memanghana.com"><img src="images/memanghana.jpg" width="100%" alt="The Me Man Ghana homepage, with the words Learn Ghana. Add to its story."></a>
 
-A place to learn Ghana's history, languages, folktales, festivals and symbols, and add what you know. I built it, and it's live.
+A place to learn Ghana's history, languages, folktales, festivals and symbols, and add what you know. I'm its founder and sole author, and it's live.
 
-**[memanghana.com](https://www.memanghana.com)**
+TypeScript, Next.js, NestJS, PostgreSQL, Prisma, Redis
+
+**[How I built it](https://danielobeng.dev/#how-mmg)** · **[memanghana.com](https://www.memanghana.com)**
 
 ## Thirteen portfolios you can walk into
 
-Press a picture to try it.
+Free templates for anyone to use. The banner at the top is my name typed into seven of them. Press a picture to try one.
 
 <table>
   <tr>
