@@ -29,7 +29,7 @@ TypeScript, Next.js, NestJS, PostgreSQL, Prisma, Redis
 
 **[How I built it](https://danielobeng.dev/#how-mmg)** · **[memanghana.com](https://www.memanghana.com)**
 
-## Thirteen portfolios you can walk into
+## Eleven portfolios you can walk into
 
 Free templates for anyone to use. The banner at the top is my name typed into seven of them. Press a picture to try one.
 
@@ -86,38 +86,24 @@ Free templates for anyone to use. The banner at the top is my name typed into se
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://blvckmen.github.io/gallery-portfolio/"><img src="images/gallery.jpg" width="100%" alt="A white gallery at night, with every photo under its own lamp"></a>
-      <b>Opening Night</b>, for photographers<br>
-      A gallery that hangs itself as people walk round.<br>
-      <a href="https://github.com/Blvckmen/gallery-portfolio">Get the code</a>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://blvckmen.github.io/studio-portfolio/"><img src="images/studio.jpg" width="100%" alt="A green film stage with a tiled wall showing a name, a studio camera and lights"></a>
       <b>Studio Floor</b>, for filmmakers<br>
       144 tiles fly apart and build the next screen.<br>
       <a href="https://github.com/Blvckmen/studio-portfolio">Get the code</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://blvckmen.github.io/darkroom-portfolio/"><img src="images/darkroom.jpg" width="100%" alt="A print of a hen in a developing tray, lit by a white lamp in a dark red room"></a>
       <b>Darkroom</b>, for photographers<br>
       Photos come up out of the paper in moving liquid.<br>
       <a href="https://github.com/Blvckmen/darkroom-portfolio">Get the code</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://blvckmen.github.io/popup-portfolio/"><img src="images/popup.jpg" width="100%" alt="An open pop-up book: a paper street at night, with a lit bakery and a black cat"></a>
       <b>Pop-up Book</b>, for writers<br>
       A paper scene unfolds as each page turns.<br>
       <a href="https://github.com/Blvckmen/popup-portfolio">Get the code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://blvckmen.github.io/oneroom-portfolio/"><img src="images/oneroom.jpg" width="100%" alt="Low winter sun through a window, falling across a small framed photograph"></a>
-      <b>One Room</b>, for portrait and still life photographers<br>
-      Move the sun, and it lands on one photo after another.<br>
-      <a href="https://github.com/Blvckmen/oneroom-portfolio">Get the code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://blvckmen.github.io/lens-portfolio/"><img src="images/lens.jpg" width="100%" alt="A large black camera lens on an orange background"></a>
@@ -136,4 +122,4 @@ Free templates for anyone to use. The banner at the top is my name typed into se
 
 There's nothing to install or build. They work on phones and with a keyboard, and anyone without 3D gets an ordinary page with the same work on it. The code is free under the MIT licence.
 
-<sub>The people in the examples are made up. Their photographs are real and credited in each template. Above, the hen is by John Towner, the red canoe by Faye Cornish and the apricots by Anthony Legrand.</sub>
+<sub>The people in the examples are made up. Their photographs are real and credited in each template. Above, the hen is by John Towner and the red canoe by Faye Cornish.</sub>
