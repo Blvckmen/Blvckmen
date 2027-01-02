@@ -40,7 +40,7 @@ Free templates for anyone to use. The banner at the top is my name typed into se
     <td colspan="2" valign="top">
       <a href="https://blvckmen.github.io/courtyard-portfolio/"><img src="images/courtyard.jpg" width="100%" alt="A round clay hut with its doors open on to a bright gallery"></a>
       <b>Courtyard</b>, for designers and small studios<br>
-      Eight doors, and a real room behind each one.<br>
+      Five painted doors, and a round room behind each one.<br>
       <a href="https://github.com/Blvckmen/courtyard-portfolio">Get the code</a>
     </td>
   </tr>
